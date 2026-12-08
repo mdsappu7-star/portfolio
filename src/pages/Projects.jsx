@@ -63,6 +63,7 @@ export default function Projects() {
                 aria-label="Scrollable project cards"
                 tabindex={0}
               >
+                {/* Timer App */}
                 <article
                   className="project-item"
                   aria-label="Timer App project card"
@@ -72,7 +73,7 @@ export default function Projects() {
                       T
                     </div>
                     <div>
-                      <p className="project-number">PROJECT 01 / 02</p>
+                      <p className="project-number">PROJECT 01 / 03</p>
                       <h2 className="project-name">
                         Timer <span className="gold">App</span>
                       </h2>
@@ -98,19 +99,20 @@ export default function Projects() {
                     <span className="project-meta-separator">:</span>
                     <span className="project-meta-value">Responsive web page</span>
                   </div>
-                  <a className="project-action" href="timer.html">
+                  <a className="project-action" href="https://github.com/mdsappu7-star/Timer">
                     VIEW TIMER APP ↗
                   </a>
                 </article>
 
+                {/* Truscko */}
                 <article className="project-item" aria-label="Truscko project card">
                   <div className="project-heading">
                     <div className="project-icon" aria-hidden="true">
-                      T
+                      TK
                     </div>
                     <div>
-                      <p className="project-number">PROJECT 02 / 02</p>
-                      <h2 className="project-name">Truscko</h2>
+                      <p className="project-number">PROJECT 02 / 03</p>
+                      <h2 className="project-name">Trusc<span className="gold">ko</span></h2>
                       <p className="project-description">
                         Product request management platform
                       </p>
@@ -135,10 +137,52 @@ export default function Projects() {
                       Quote Ready → Customer Approval → Payment
                     </span>
                   </div>
-                  <a className="project-action" href="truscko.html">
+                  <a className="project-action" href="https://github.com/mdsappu7-star/Truscko">
                     VIEW TRUSCKO ↗
                   </a>
                 </article>
+
+                {/* Portfolio */}
+                 <article
+                  className="project-item"
+                  aria-label="Portfolio project card"
+                >
+                  <div className="project-heading">
+                    <div className="project-icon" aria-hidden="true">
+                      P
+                    </div>
+                    <div>
+                      <p className="project-number">PROJECT 03 / 03</p>
+                      <h2 className="project-name">
+                        Portfolio <span className="gold">Project</span>
+                      </h2>
+                      <p className="project-description">
+                        Card Style Portfolio
+                      </p>
+                    </div>
+                  </div>
+                  <div className="project-meta">
+                    <span className="project-meta-label">Category</span>
+                    <span className="project-meta-separator">:</span>
+                    <span className="project-meta-value">Frontend UI</span>
+                  </div>
+                  <div className="project-meta">
+                    <span className="project-meta-label">Technology</span>
+                    <span className="project-meta-separator">:</span>
+                    <span className="project-meta-value">
+                    ReactJS, HTML, CSS
+                    </span>
+                  </div>
+                  <div className="project-meta">
+                    <span className="project-meta-label">Interface</span>
+                    <span className="project-meta-separator">:</span>
+                    <span className="project-meta-value">ID card UI</span>
+                  </div>
+                  <a className="project-action" href="https://github.com/mdsappu7-star/portfolio">
+                    PORTFOLIO ↗
+                  </a>
+                </article>
+
               </div>
             </div>
           </section>
