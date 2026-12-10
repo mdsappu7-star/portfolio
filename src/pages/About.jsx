@@ -93,7 +93,9 @@ export default function About() {
 
           <footer className="footer">
             <div className="actions">
-              <a href="/public/assets/my.pdf" className="btn btn-primary">
+              <a href="/assets/my.pdf"
+                download="Mohammed_Afsal_CV.pdf"
+                className="btn btn-primary">
                 SEE MY CV
               </a>
               <Link to="/contact" className="btn btn-outline">
