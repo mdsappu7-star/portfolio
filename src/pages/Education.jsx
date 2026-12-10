@@ -62,7 +62,9 @@ export default function Education() {
                 <div className="detail">
                   <span className="detail-label">Institution</span>
                   <span className="detail-separator">:</span>
-                  <span className="detail-value">Nandha Polytechnic College</span>
+                  <span className="detail-value">
+                    Nandha Polytechnic College
+                  </span>
                 </div>
                 <div className="detail">
                   <span className="detail-label">Study Period</span>
@@ -85,9 +87,11 @@ export default function Education() {
 
           <footer className="footer">
             <div className="actions">
-              <a href="/assets/my.pdf"
+              <a
+                href="/assets/my.pdf"
                 download="Mohammed_Afsal_CV.pdf"
-                className="btn btn-primary">
+                className="btn btn-primary"
+              >
                 SEE MY CV
               </a>
               <Link to="/contact" className="btn btn-outline">

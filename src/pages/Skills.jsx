@@ -60,7 +60,6 @@ export default function Skills() {
               <p className="role">FULL STACK DEVELOPER</p>
 
               <div className="details">
-
                 <div className="detail">
                   <span className="detail-label">Training</span>
                   <span className="detail-separator">:</span>
@@ -88,23 +87,23 @@ export default function Skills() {
                 <div className="detail">
                   <span className="detail-label">Languages</span>
                   <span className="detail-separator">:</span>
-                  <span className="detail-value">Python, C++, Java, JavaScript</span>
+                  <span className="detail-value">
+                    Python, C++, Java, JavaScript
+                  </span>
                 </div>
 
                 <div className="detail">
                   <span className="detail-label">Tools</span>
                   <span className="detail-separator">:</span>
-                  <span className="detail-value">
-                    Git, GitHub, CMake
-                  </span>
+                  <span className="detail-value">Git, GitHub, CMake</span>
                 </div>
-
-                
 
                 <div className="detail">
                   <span className="detail-label">AI & Workflow</span>
                   <span className="detail-separator">:</span>
-                  <span className="detail-value">Prompt Engineering, Prompt Design, AI-Assisted Development</span>
+                  <span className="detail-value">
+                    Prompt Engineering, Prompt Design, AI-Assisted Development
+                  </span>
                 </div>
 
                 {/* <div className="detail">
@@ -112,19 +111,17 @@ export default function Skills() {
                   <span className="detail-separator">:</span>
                   <span className="detail-value">Django</span>
                 </div> */}
-
-
-                
-
               </div>
             </div>
           </section>
 
           <footer className="footer">
             <div className="actions">
-              <a href="/assets/my.pdf"
+              <a
+                href="/assets/my.pdf"
                 download="Mohammed_Afsal_CV.pdf"
-                className="btn btn-primary">
+                className="btn btn-primary"
+              >
                 SEE MY CV
               </a>
               <Link to="/contact" className="btn btn-outline">

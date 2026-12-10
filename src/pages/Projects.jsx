@@ -97,22 +97,32 @@ export default function Projects() {
                   <div className="project-meta">
                     <span className="project-meta-label">Interface</span>
                     <span className="project-meta-separator">:</span>
-                    <span className="project-meta-value">Responsive web page</span>
+                    <span className="project-meta-value">
+                      Responsive web page
+                    </span>
                   </div>
-                  <a className="project-action" href="https://github.com/mdsappu7-star/Timer">
+                  <a
+                    className="project-action"
+                    href="https://github.com/mdsappu7-star/Timer"
+                  >
                     VIEW TIMER APP ↗
                   </a>
                 </article>
 
                 {/* Truscko */}
-                <article className="project-item" aria-label="Truscko project card">
+                <article
+                  className="project-item"
+                  aria-label="Truscko project card"
+                >
                   <div className="project-heading">
                     <div className="project-icon" aria-hidden="true">
                       TK
                     </div>
                     <div>
                       <p className="project-number">PROJECT 02 / 03</p>
-                      <h2 className="project-name">Trusc<span className="gold">ko</span></h2>
+                      <h2 className="project-name">
+                        Trusc<span className="gold">ko</span>
+                      </h2>
                       <p className="project-description">
                         Product request management platform
                       </p>
@@ -128,7 +138,9 @@ export default function Projects() {
                   <div className="project-meta">
                     <span className="project-meta-label">Stack</span>
                     <span className="project-meta-separator">:</span>
-                    <span className="project-meta-value">Django, Bootstrap</span>
+                    <span className="project-meta-value">
+                      Django, Bootstrap
+                    </span>
                   </div>
                   <div className="project-meta">
                     <span className="project-meta-label">Workflow</span>
@@ -137,13 +149,16 @@ export default function Projects() {
                       Quote Ready → Customer Approval → Payment
                     </span>
                   </div>
-                  <a className="project-action" href="https://github.com/mdsappu7-star/Truscko">
+                  <a
+                    className="project-action"
+                    href="https://github.com/mdsappu7-star/Truscko"
+                  >
                     VIEW TRUSCKO ↗
                   </a>
                 </article>
 
                 {/* Portfolio */}
-                 <article
+                <article
                   className="project-item"
                   aria-label="Portfolio project card"
                 >
@@ -170,7 +185,7 @@ export default function Projects() {
                     <span className="project-meta-label">Technology</span>
                     <span className="project-meta-separator">:</span>
                     <span className="project-meta-value">
-                    ReactJS, HTML, CSS
+                      ReactJS, HTML, CSS
                     </span>
                   </div>
                   <div className="project-meta">
@@ -178,20 +193,24 @@ export default function Projects() {
                     <span className="project-meta-separator">:</span>
                     <span className="project-meta-value">ID card UI</span>
                   </div>
-                  <a className="project-action" href="https://github.com/mdsappu7-star/portfolio">
+                  <a
+                    className="project-action"
+                    href="https://github.com/mdsappu7-star/portfolio"
+                  >
                     PORTFOLIO ↗
                   </a>
                 </article>
-
               </div>
             </div>
           </section>
 
           <footer className="footer">
             <div className="actions">
-              <a href="/assets/my.pdf"
+              <a
+                href="/assets/my.pdf"
                 download="Mohammed_Afsal_CV.pdf"
-                className="btn btn-primary">
+                className="btn btn-primary"
+              >
                 SEE MY CV
               </a>
               <Link to="/contact" className="btn btn-outline">

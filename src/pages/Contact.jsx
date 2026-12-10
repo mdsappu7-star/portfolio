@@ -6,7 +6,7 @@ import usePortfolioEffects from "../usePortfolioEffects";
 // Get a free access key at https://web3forms.com (it is emailed to you).
 // Messages from this form are delivered to that email address.
 // The key is safe to keep in public code.
-const ACCESS_KEY = "YOUR_ACCESS_KEY_HERE";
+const ACCESS_KEY = "4b713375-cd4e-4088-a8ca-7db93bab8b9b";
 
 const FIELDS = ["name", "email", "subject", "message"];
 const EMPTY = { name: "", email: "", subject: "", message: "" };
@@ -216,7 +216,9 @@ export default function Contact() {
                     type="submit"
                     className="send-btn"
                     disabled={sending}
-                    style={sending ? { opacity: 0.7, cursor: "wait" } : undefined}
+                    style={
+                      sending ? { opacity: 0.7, cursor: "wait" } : undefined
+                    }
                   >
                     {sending ? "SENDING..." : "SEND MESSAGE"}
                   </button>
